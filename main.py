@@ -64,6 +64,9 @@ def main():
         logger.info("Step 3: Generating mutation matrices")
         generator = MatrixGenerator(args.output_dir)
         
+        # Load display names for clade labeling
+        generator.load_display_names(data['display_names'])
+        
         clade_summary = builder.get_mutation_summary()
         binary_matrix = generator.create_binary_matrix(clade_summary)
         summary_matrix = generator.create_summary_matrix(clade_summary)
@@ -78,7 +81,7 @@ def main():
         
         # Print summary
         logger.info("=== RESULTS SUMMARY ===")
-        logger.info(f"Generated matrices for {stats['total_clades']} clades and {stats['total_mutations']} mutations")
+        logger.info(f"Generated transposed matrix: {stats['total_mutations']} mutations × {stats['total_clades']} clades")
         logger.info(f"Matrix sparsity: {stats['matrix_sparsity']:.3f}")
         logger.info(f"Average mutations per clade: {stats['avg_mutations_per_clade']:.2f}")
         logger.info("\nOutput files:")

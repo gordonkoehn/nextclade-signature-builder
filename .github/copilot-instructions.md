@@ -29,8 +29,10 @@ This is a Python project for analyzing SARS-CoV-2 clade hierarchies and mutation
 1. Data fetching from Nextstrain GitHub repository
 2. Hierarchical tree construction with proper parent-child relationships
 3. Mutation accumulation along lineages
-4. Binary matrix generation (52 clades × 167 mutations)
-5. Statistical analysis and CSV output formats
+4. Binary matrix generation (167 mutations × 52 clades, transposed format)
+5. Clade display name resolution (e.g., 20I → 20I (Alpha))
+6. Simplified mutation labeling (e.g., nuc:14408T → 14408T)
+7. Statistical analysis and CSV output formats
 
 ## Status: COMPLETED
 - ✅ All components implemented and tested

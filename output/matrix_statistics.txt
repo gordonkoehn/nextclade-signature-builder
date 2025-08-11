@@ -1,0 +1,34 @@
+Mutation Matrix Statistics
+==============================
+(Mutations as rows, Clades as columns)
+
+Total Mutations: 167
+Total Clades: 52
+Matrix Sparsity: 0.919
+Average Mutations per Clade: 13.60
+Max Mutations per Clade: 24
+Min Mutations per Clade: 2
+
+Most Common Mutations:
+  14408C: 52 clades
+  8782C: 52 clades
+  14408T: 50 clades
+  23403G: 50 clades
+  28881A: 37 clades
+  28882A: 37 clades
+  18163G: 30 clades
+  23599G: 30 clades
+  21618T: 28 clades
+  22775A: 28 clades
+
+Least Common Mutations:
+  10319T: 1 clades
+  11332G: 1 clades
+  11451G: 1 clades
+  1163T: 1 clades
+  12049T: 1 clades
+  12730A: 1 clades
+  12778T: 1 clades
+  12892A: 1 clades
+  13057T: 1 clades
+  13121T: 1 clades

@@ -70,7 +70,7 @@ python main.py --data-dir ./data --output-dir ./results --prefix covid_mutations
 
 The tool generates several output files:
 
-1. **Binary Matrix** (`*_binary.csv`): Binary matrix where rows are clades and columns are mutations
+1. **Binary Matrix** (`*_binary.csv`): Transposed binary matrix where rows are mutations (simplified format like "14408T") and columns are clades with display names (like "20I (Alpha)")
 2. **Summary Matrix** (`*_summary.csv`): Detailed information about each clade including parent relationships and mutation counts
 3. **Statistics** (`matrix_statistics.txt`): Comprehensive statistics about the mutation landscape
 
@@ -97,7 +97,7 @@ nextclade-signature-builder/
 
 2. **Tree Building**: The `TreeBuilder` class constructs a hierarchical tree structure representing clade relationships and accumulates mutations along each lineage path from root to leaf.
 
-3. **Matrix Generation**: The `MatrixGenerator` class creates binary matrices where each row represents a clade and each column represents a mutation, with 1 indicating the presence of that mutation in the clade's signature.
+3. **Matrix Generation**: The `MatrixGenerator` class creates binary matrices where each row represents a mutation (simplified format) and each column represents a clade (with display names), with 1 indicating the presence of that mutation in the clade's signature.
 
 4. **Analysis**: Statistical analysis provides insights into mutation patterns, clade diversity, and matrix properties.
 
@@ -106,10 +106,11 @@ nextclade-signature-builder/
 The binary matrix will look like this:
 
 ```
-           mutation1  mutation2  mutation3  ...
-clade_A           1          0          1  ...
-clade_B           1          1          1  ...
-clade_C           0          1          0  ...
+                19A  20I (Alpha)  20H (Beta)  21A (Delta)  ...
+14408T           1           1            1            1   ...
+8782C            1           1            1            1   ...
+23403G           1           1            1            1   ...
+10097A           0           0            0            0   ...
 ...
 ```
 
